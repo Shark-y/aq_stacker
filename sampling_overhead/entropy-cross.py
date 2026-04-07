@@ -2,7 +2,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 from scipy.stats import norm, binned_statistic, pearsonr
 import sys
-sys.path.insert(0, '../../../../E03-Hybrid/DPE-HT/hdot') 
+sys.path.insert(0, '../hdot') 
 import htest
 import htest_executor as executor
 

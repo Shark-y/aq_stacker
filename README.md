@@ -14,6 +14,13 @@ quantum MatMul provides a viable path toward super-classical efficiency in high-
 
 More details in doc/paper.pdf
 
+## Folder Layout
+
+* classifier: IRIS, MNIST classifiers using our algorithm (See experimental results in paper).
+* htest: Algorithm implementation using the Hadamard Test.
+* lib : Utility code.
+* sampling_overhead: Experiment to the effect of Shanon Entropy as a "noise supressor".
+
 ## Precision and Sampling Overhead of the Hadamard Test
 
 ![](sampling_overhead/entropy_normal_uniform_1024.png "Title")
